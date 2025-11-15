@@ -1,20 +1,14 @@
 'use strict'
-const car = {  
-    brand: 'Toyota',  
-    model: 'Camry',  
-    year: 2021,  
-    isEngineOn: false,  
-      
-    startEngine() {  
-        this.isEngineOn = true;  
-        console.log(`Двигатель ${this.brand} ${this.model} запущен.`);  
-    },  
-      
-    stopEngine() {  
-        this.isEngineOn = false;  
-        console.log(`Двигатель ${this.brand} ${this.model} заглушен.`);  
-    }  
+const salaries = {  
+    ivan: 1200,  
+    maria: 1500,  
+    petr: 1100,  
+    anna: 1600  
 };  
   
-car.startEngine();  
-car.stopEngine();  
+let totalSum = 0;  
+  
+for (let employee in salaries) {  
+    totalSum += salaries[employee];  
+}  
+console.log(`Общая сумма зарплат: ${totalSum}`);  
